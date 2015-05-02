@@ -1,5 +1,4 @@
-Internal Reedb API documentation
-===
+This document tries to describe the access interface when using Reedb as a Gem. It also outlines what functions are even available to the HTTP interface and what other information is abstracted away from external applications.
 
 
 	# Returns a list of all vaults tracked by Reedb (by the current user).
