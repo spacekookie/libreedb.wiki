@@ -31,9 +31,10 @@ Internal Reedb API documentation
 	create_vault(name, path, passphrase, encryption = :auto)
 
 
-	# Removes a vault from the file system. This requires special privileges to do via
-	# this interface to prevent deleting vaults without the users permission. Will also
-	# fire a user interrupt to alert them of this behaviour depending on platform
+	# Removes a vault from the file system. This requires special privileges 
+	# to do via this interface to prevent deleting vaults without the users 
+	# permission. Will also fire a user interrupt to alert them of this 
+	# behaviour depending on platform.
 	#
 	# Params: 	
 	# 		'uuid' of the vault
