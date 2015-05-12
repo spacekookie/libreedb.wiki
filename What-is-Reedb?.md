@@ -28,6 +28,8 @@ All you should know now is that it's rather simple and starts with `require 'ree
 
 If you don't like or know Ruby, you're still in luck. You can use Reedb without having to use Ruby. Possible via a daemon and HTTP interface that lets you interact with almost everything Reedb has to offer. Things that it doesn't offer by default can be enabled with a config file change.
 
+Again, there is a while section about how to use Reedb via HTTP. It is a bit more complex but the interface stack makes it just as easy to use!
+
 ===
 
 I hope this document could roughly explain what Reedb is. Make sure to continue reading the documentation. To very quickly make your data look like this:
