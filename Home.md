@@ -1,6 +1,35 @@
 Welcome to the Reedb wiki!
 
-The following pages should hopefully guide you to building applications with Reedb.
-If you find any of the articles lacking, feel free to improve them.
+I hope that the following few pages will help you create applications with Reedb and learn about a new and secure way to store user data. If you find any of the pages lacking, feel free to improve them or open an issue with the `wiki` tag for it.
 
-Note that this is not required to develop applications for Reepass, as the project provides a wrapper library for those functions to abstract away the HTTP communication.
+Also feel free to browse any of the pages. But, if you're just getting started I recommend the following reading order for you.
+
+### Basics
+
+- [What is Reedb]
+- [What is a vault]
+- [How to use Reedb]
+- [[Interfaces Overview](https://github.com/tr-lonelyrobot/reedb/wiki/Reedb-Interfaces-Overview)]
+
+### Gems Interface
+
+- [Introduction]
+- [CONFIG and management]
+- [VAULTS and management]
+
+### HTTP Interface
+
+- [Introduction]
+- [CONFIG and management]
+- [VAULTS and management]
+- [The Daemon]
+
+### Specifications
+
+- [HTTP Specification]
+- [Internal Mapping]
+- [[Searching Headers](https://github.com/tr-lonelyrobot/reedb/wiki/Header-search-API)]
+- [Best practises]
+
+If you still have questions after this, feel free to contact me on twitter or writen me an email: sabel.katharina@gmail.com.
+If you think Reedb can be improved, please create an issue aboutit. Or, even better, fork, implement, merge! It's all [LGPL v3](https://tldrlegal.com/license/gnu-lesser-general-public-license-v3-%28lgpl-3%29).
