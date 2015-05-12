@@ -19,7 +19,7 @@ So that you don't have to do that Reedb also provides a few interfaces to intera
 
 ##### Ruby developer?
 
-If you develop in Ruby you're in luck. You can just use Reedb as a gem! Yay. That means you use the Gem Interface and don't have to worry about anything like the daemon or HTTP wrappers. There is a whole section about how to use Reedb as a daemon.
+If you develop in Ruby you're in luck. You can just use Reedb as a gem! Yay. That means you use the Gem Interface and don't have to worry about anything like the daemon or HTTP wrappers. There is a whole section about how to use Reedb as a gem!
 
 All you should know now is that it's rather simple and starts with `require 'reedb'` and ends with `Reedb::Core::terminate` :)
 
