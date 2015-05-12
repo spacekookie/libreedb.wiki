@@ -6,7 +6,7 @@ Also feel free to browse any of the pages. But, if you're just getting started I
 
 ### Basics
 
-- [What is Reedb]
+- [[What is Reedb](https://github.com/tr-lonelyrobot/reedb/wiki/What-is-Reedb%3F)]
 - [What is a vault]
 - [How to use Reedb]
 - [[Interfaces Overview](https://github.com/tr-lonelyrobot/reedb/wiki/Reedb-Interfaces-Overview)]
