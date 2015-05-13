@@ -1,5 +1,5 @@
 This document aims to outline the roadmap of the Reedb project. It is structured into version sections that then describe implemented and non-implemented features.
-If you want to suggest something gets added onto the roadmap, create a new issue with the "enhancement" tag.
+If you want to suggest something gets added onto the roadmap, create a new issue with the "enhancement" tag and describe the feature + the timeline integration with the roadmap.
 
 ===
 
@@ -19,14 +19,14 @@ If you want to suggest something gets added onto the roadmap, create a new issue
 [ ] General bugfixes and stability improvements
 ```
 
-#### Version 0.9.12
+#### Version 0.10
 ```
 [ ] Implement data integrity checkers for data-files/ configs and keys
 [ ] Implement Twofish encryption on vault files
 ```
 
 
-#### Version 0.9.13
+#### Version 0.10.1
 ```
 [ ] Implement Serpent encryption on vault files
 ```
