@@ -9,8 +9,8 @@ If you want to suggest something gets added onto the roadmap, create a new issue
 [X] Implement basic Gem interface
 [ ] Implement all basic HTTP interface features
 [ ] Implement Configuration Interface
-[ ] Provide interfaces for operating systems to launch Reedb as a daemon/ service
-[ ] Create packaging workflow
+[ ] Provide interfaces for operating systems to manage service
+[ ] Create packaging pipeline/ workflow
 ```
 
 #### Version 0.9.11
