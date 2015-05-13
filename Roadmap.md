@@ -23,10 +23,13 @@ If you want to suggest something gets added onto the roadmap, create a new issue
 ```
 [ ] Implement data integrity checkers for data-files/ configs and keys
 [ ] Implement Twofish encryption on vault files
+[ ] Implement Serpent encryption on vault files
+[ ] Physically split Headers and Bodies to parse them independently
+[ ] First preparations for multi-user vaults
+[ ] Implement migration helpers to move vaults between versions (!!!)
 ```
-
 
 #### Version 0.10.1
 ```
-[ ] Implement Serpent encryption on vault files
+[ ] General bugfixes and stability improvements
 ```
