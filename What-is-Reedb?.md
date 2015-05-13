@@ -46,3 +46,5 @@ I hope this document could roughly explain what Reedb is. Make sure to continue 
 	M0VtQUxoeXlLZlBsZnpjTUIzRm1IYnpjcWdQU0RMRTBiSWtZbVpvL3NyN1VR
 	RQpVRHVqVndnPQ==
 
+
+[Next up in the reading list: [Vaults & Files](https://github.com/tr-lonelyrobot/reedb/wiki/Vaults-&-Files)]
