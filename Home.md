@@ -33,3 +33,5 @@ Also feel free to browse any of the pages. But, if you're just getting started I
 
 If you still have questions after this, feel free to contact me on twitter or writen me an email: sabel.katharina@gmail.com.
 If you think Reedb can be improved, please create an issue aboutit. Or, even better, fork, implement, merge! It's all [LGPL v3](https://tldrlegal.com/license/gnu-lesser-general-public-license-v3-%28lgpl-3%29).
+
+Make sure to checkout the [roadmap](https://github.com/tr-lonelyrobot/reedb/wiki/Roadmap)
