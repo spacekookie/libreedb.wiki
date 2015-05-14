@@ -8,7 +8,6 @@ Also feel free to browse any of the pages. But, if you're just getting started I
 
 - [[What is Reedb](https://github.com/tr-lonelyrobot/reedb/wiki/What-is-Reedb%3F)]
 - [[Vaults & Files](https://github.com/tr-lonelyrobot/reedb/wiki/Vaults-&-Files)]
-- [How to use Reedb]
 - [[Interfaces Overview](https://github.com/tr-lonelyrobot/reedb/wiki/Reedb-Interfaces-Overview)]
 
 ### Gems Interface
@@ -26,8 +25,8 @@ Also feel free to browse any of the pages. But, if you're just getting started I
 
 ### Specifications
 
-- [HTTP Specification]
-- [Internal Mapping]
+- [[HTTP Specification](https://github.com/tr-lonelyrobot/reedb/wiki/HTTP-interface-specification)] - (Might be outdated)
+- [[Internal Mapping](https://github.com/tr-lonelyrobot/reedb/wiki/Internal-access-API)] - (Might be outdated)
 - [[Searching Headers](https://github.com/tr-lonelyrobot/reedb/wiki/Header-search-API)]
 - [Best practises]
 
