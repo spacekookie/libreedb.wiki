@@ -1,36 +1,54 @@
-Welcome to the Reedb wiki!
+Welcome to the ReeDB wiki!
+==========================
 
 I hope that the following few pages will help you create applications with Reedb and learn about a new and secure way to store user data. If you find any of the pages lacking, feel free to improve them or open an issue with the `wiki` tag for it.
 
 Also feel free to browse any of the pages. But, if you're just getting started I recommend the following reading order for you.
 
-### Basics
+Basics
+------
 
-- [[What is Reedb](https://github.com/tr-lonelyrobot/reedb/wiki/What-is-Reedb%3F)]
-- [[Vaults & Files](https://github.com/tr-lonelyrobot/reedb/wiki/Vaults-&-Files)]
-- [[Interfaces Overview](https://github.com/tr-lonelyrobot/reedb/wiki/Reedb-Interfaces-Overview)]
+- [What is Reedb](../What-is-Reedb%3F)
+- [Vaults & Files](../Vaults-&-Files)
+- [Interfaces Overview](../Reedb-Interfaces-Overview)
 
-### Gems Interface
+Gems Interface
+--------------
 
-- [Introduction]
-- [CONFIG and management]
-- [VAULTS and management]
+- [Introduction]()
+- [CONFIG and management]()
+- [VAULTS and management]()
 
-### HTTP Interface
+HTTP Interface
+--------------
 
-- [Introduction]
-- [CONFIG and management]
-- [VAULTS and management]
-- [The Daemon]
+- [Introduction]()
+- [CONFIG and management]()
+- [VAULTS and management]()
+- [The Daemon]()
 
-### Specifications
+Specifications
+--------------
 
-- [[HTTP Specification](https://github.com/tr-lonelyrobot/reedb/wiki/HTTP-interface-specification)] - (Might be outdated)
-- [[Internal Mapping](https://github.com/tr-lonelyrobot/reedb/wiki/Internal-access-API)] - (Might be outdated)
-- [[Searching Headers](https://github.com/tr-lonelyrobot/reedb/wiki/Header-search-API)]
-- [Best practises]
+- [HTTP Specification](../HTTP-interface-specification) - (Might be outdated)
+- [Internal Mapping](../Internal-access-API) - (Might be outdated)
+- [Searching Headers](../Header-search-API)
+- [Best practises]()
 
-If you still have questions after this, feel free to contact me on twitter or writen me an email: sabel.katharina@gmail.com.
-If you think Reedb can be improved, please create an issue aboutit. Or, even better, fork, implement, merge! It's all [LGPL v3](https://tldrlegal.com/license/gnu-lesser-general-public-license-v3-%28lgpl-3%29).
+If you still have questions after this, feel free to contact me on twitter or write me an email: sabel.katharina@gmail.com
 
-Make sure to checkout the [roadmap](https://github.com/tr-lonelyrobot/reedb/wiki/Roadmap)
+If you think ReeDB can be improved, please create an issue about it or even better, fork, implement, merge! It's all [LGPL v3].
+
+Make sure to checkout the [roadmap](../Roadmap)
+
+Binary packages
+---------------
+
+Archlinux: [AUR]
+Debian/Ubuntu: -
+Redhat/Fedora: -
+Gentoo: -
+
+
+[LGPL v3]: https://tldrlegal.com/license/gnu-lesser-general-public-license-v3-%28lgpl-3%29
+[AUR]: https://aur.archlinux.org/packages/ruby-reedb/
