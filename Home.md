@@ -44,10 +44,10 @@ Make sure to checkout the [roadmap](../Roadmap)
 Binary packages
 ---------------
 
-Archlinux: [AUR]
-Debian/Ubuntu: -
-Redhat/Fedora: -
-Gentoo: -
+  - Archlinux: [AUR]
+  - Debian/Ubuntu: -
+  - Redhat/Fedora: -
+  - Gentoo: -
 
 
 [LGPL v3]: https://tldrlegal.com/license/gnu-lesser-general-public-license-v3-%28lgpl-3%29
