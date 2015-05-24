@@ -15,7 +15,7 @@ Basics
 Gems Interface
 --------------
 
-- [Introduction]()
+- [Introduction](../Gem-introduction)
 - [CONFIG and management]()
 - [VAULTS and management]()
 
