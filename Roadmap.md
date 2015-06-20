@@ -3,7 +3,7 @@ If you want to suggest something gets added onto the roadmap, create a new issue
 
 ===
 
-#### Version 0.10.7
+#### Version 0.10.7 [current]
 ```
 [X] All basic Vault operations
 [X] Basic Gem interface
