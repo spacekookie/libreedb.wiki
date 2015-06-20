@@ -8,14 +8,14 @@ Also feel free to browse any of the pages. But, if you're just getting started I
 Basics
 ------
 
-- [What is Reedb](../What-is-Reedb%3F)
-- [Vaults & Files](../Vaults-&-Files)
-- [Interfaces Overview](../Reedb-Interfaces-Overview)
+- [What is Reedb](./What-is-Reedb%3F)
+- [Vaults & Files](./Vaults-&-Files)
+- [Interfaces Overview](./Reedb-Interfaces-Overview)
 
 Gems Interface
 --------------
 
-- [Introduction](../Gem-introduction)
+- [Introduction](./Gem-introduction)
 - [CONFIG and management]()
 - [VAULTS and management]()
 
@@ -30,16 +30,16 @@ HTTP Interface
 Specifications
 --------------
 
-- [HTTP Specification](../HTTP-interface-specification) - (Might be outdated)
-- [Internal Mapping](../Internal-access-API) - (Might be outdated)
-- [Searching Headers](../Header-search-API)
+- [HTTP Specification](./HTTP-interface-specification) - (Might be outdated)
+- [Internal Mapping](./Internal-access-API) - (Might be outdated)
+- [Searching Headers](./Header-search-API)
 - [Best practises]()
 
 If you still have questions after this, feel free to contact me on twitter or write me an email: sabel.katharina@gmail.com
 
 If you think ReeDB can be improved, please create an issue about it or even better, fork, implement, merge! It's all [LGPL v3].
 
-Make sure to checkout the [roadmap](../Roadmap)
+Make sure to checkout the [roadmap](./Roadmap)
 
 Binary packages
 ---------------
