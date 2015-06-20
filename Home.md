@@ -1,4 +1,4 @@
-Welcome to the ReeDB wiki!
+Welcome to the Reedb wiki!
 ==========================
 
 I hope that the following few pages will help you create applications with Reedb and learn about a new and secure way to store user data. If you find any of the pages lacking, feel free to improve them or open an issue with the `wiki` tag for it.
