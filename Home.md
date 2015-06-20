@@ -39,7 +39,7 @@ If you still have questions after this, feel free to contact me on twitter or wr
 
 If you think ReeDB can be improved, please create an issue about it or even better, fork, implement, merge! It's all [LGPL v3].
 
-Make sure to checkout the [roadmap](./Roadmap)
+Make sure to checkout the [roadmap](./Roadmap) and [changelog](./Changelog)
 
 Binary packages
 ---------------
