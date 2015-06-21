@@ -3,30 +3,21 @@ If you want to suggest something gets added onto the roadmap, create a new issue
 
 ===
 
-#### Version 0.10.7 [current]
-```
-[X] All basic Vault operations
-[X] Basic Gem interface
-[X] All basic HTTP interface features
-[X] Configuration Interface
-[X] Vault debouncer
-```
-
-#### Version 0.11
+### Version 0.12
 ```
 [ ] Change passphrase on vaults
 [ ] Provide shared config directories
 [ ] Create packaging pipeline/ workflow
 ```
 
-### Version 0.12
+### Version 0.13
 ```
 [ ] Interfaces for operating systems to manage service
 [ ] General bugfixes and stability improvements
 [ ] Twofish encryption on vault files
 ```
 
-#### Version 0.13
+#### Version 0.14
 ```
 [ ] Implement data integrity checkers for data-files/ configs and keys
 [ ] Implement Serpent encryption on vault files
