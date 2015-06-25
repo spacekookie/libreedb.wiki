@@ -1,5 +1,3 @@
-**THIS ARTICLE IS A DUMMY TO REMIND ME WHERE TO CREATE PACKAGE REPOS - spacekookie**
-
 This page will show you how to install Reedb as a binary package for different distributions.
 
 ### Fedora
@@ -7,14 +5,14 @@ Installing on Fedora can be done by adding an RPM repo and using dnf (yum in pre
 
 If you're using **dnf**:
 ```
-$ sudo dnf config-manager --add-repo=https://rpm.lonelyrobot.io/reedb/fedora/$(rpm -R %fedora)/
-$ sudo dnf install reedb
+# dnf config-manager --add-repo=https://rpm.lonelyrobot.io/reedb/fedora/$(uname -i)/
+# dnf install reedb
 ```
 
 And if you're still using **yum**:
 ```
-$ sudo yum-config-manager --add-repo=https://rpm.lonelyrobot.io/reedb/fedora/$(rpm -R %fedora)/
-$ sudo yum install reedb
+# yum-config-manager --add-repo=https://rpm.lonelyrobot.io/reedb/fedora/$(uname -i)/
+# yum install reedb
 ```
 
 ### Arch Linux
