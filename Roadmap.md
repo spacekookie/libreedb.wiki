@@ -5,23 +5,21 @@ If you want to suggest something gets added onto the roadmap, create a new issue
 
 ### Version 0.12
 ```
-[ ] Change passphrase on vaults
-[ ] Provide shared config directories
-[ ] Create packaging pipeline/ workflow
+[X] Complete rewrite of the project in C/C++
+[X] Change cryptography to libcrypto++
+[ ] Provide basic functionality in a cmake built library
+[ ] Provide RESTful API via an extention written in $language
 ```
 
 ### Version 0.13
 ```
-[ ] Interfaces for operating systems to manage service
-[ ] General bugfixes and stability improvements
-[ ] Twofish encryption on vault files
+[ ] Restructure crypto engine (dependency injection)
+[ ] Lay groundworks for multi-user vaults
+[ ] Implement libprotobuf-3 for speed
+[ ] Lay groundworks for watchdog threads for scaling
 ```
 
 #### Version 0.14
 ```
-[ ] Implement data integrity checkers for data-files/ configs and keys
-[ ] Implement Serpent encryption on vault files
-[ ] Physically split Headers and Bodies to parse them independently
-[ ] First preparations for multi-user vaults
-[ ] Implement migration helpers to move vaults between versions
+[ ] Cake?
 ```
